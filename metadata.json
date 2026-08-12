@@ -1,0 +1,5 @@
+{
+  "name": "NFS-AI Portal",
+  "description": "An educational portal to discover and use over 140 AI tools and 8 specialized super assistants for students and teachers at Newton Free School. Features include a categorized tool directory, intelligent assistants for tasks like essay analysis and lesson planning, and a command palette for quick access.",
+  "requestFramePermissions": []
+}
